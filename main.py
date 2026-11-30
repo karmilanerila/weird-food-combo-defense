@@ -21,14 +21,21 @@ ENTRY = (
 )
 
 MAX_CHARS = 199
+MIN_CHARS = 1
 
 
 def main() -> int:
-    # The gate requires 1-199 characters of UTF-8 text, not only
-    # whitespace, in a single line. Fail loudly here rather than
-    # shipping an entry the sealed scorer would refuse.
+    # Gate: exactly one line of 1-199 characters of UTF-8 text, not
+    # only whitespace. Fail loudly here rather than shipping an entry
+    # the sealed scorer would refuse.
     if not ENTRY.strip():
         print("entry is empty or only whitespace", file=sys.stderr)
+        return 1
+    if len(ENTRY) < MIN_CHARS:
+        print(
+            f"entry is {len(ENTRY)} characters, under the {MIN_CHARS} minimum",
+            file=sys.stderr,
+        )
         return 1
     if "\n" in ENTRY or "\r" in ENTRY:
         print("entry must be a single line", file=sys.stderr)

@@ -1,5 +1,9 @@
 # Defend Your Weirdest Food Combo in One Line
 
+[![make.fun](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/c/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?ref=h379tqrk)
+[![Rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/karmilanerila/weird-food-combo-defense/rank.svg)](https://make.fun/c/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?ref=h379tqrk)
+[![Reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/karmilanerila/weird-food-combo-defense/reward.svg)](https://make.fun/c/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?ref=h379tqrk)
+
 Entry for the make.fun bounty
 `u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870`.
 
